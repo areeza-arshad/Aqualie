@@ -1,0 +1,15 @@
+@import "@flaticon/flaticon-uicons/css/all/all";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* index.css */
+body {
+  @apply bg-[url('/assets/images/hero-section.jpg')] bg-cover bg-center bg-no-repeat w-full lg:px-14 h-screen lg:overflow-hidden;
+}
+
+:root {
+  --heading-color: #527A80;
+  --text-color: #305974;
+}
